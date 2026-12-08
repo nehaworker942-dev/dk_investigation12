@@ -1,5 +1,5 @@
 /* ===== ADD YOUR WHATSAPP NUMBER HERE (10 digits, no +91 or spaces), e.g. var PHONE="98XXXXXXXX"; ===== */
-var PHONE="";
+var PHONE="9509776928";
 /* ===================================================================================================== */
 function wa(m){return PHONE?"https://wa.me/91"+PHONE+"?text="+encodeURIComponent(m):"contact.html"}
 document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.dataset.wa)});
